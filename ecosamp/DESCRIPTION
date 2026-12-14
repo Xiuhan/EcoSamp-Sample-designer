@@ -3,13 +3,12 @@ Title: EcoSamp environmental sample designing algorithm
 Version: 0.0.1.1000
 Authors@R: 
     c(
-        person("Xiuhan", "Zhang", 
-            email = "xiuhan.zhang17@imperial.ac.uk", 
-            role = c("aut", "cre", "cph"),
-            comment = c(ORCID = "0009-0001-2547-6801")
+        person("Anonymous", "Author1",
+            email = "anonymous@example.com",
+            role = c("aut", "cre", "cph")
         ),
-        person("William", "Chia", 
-            email = "william.chia22@imperial.ac.uk", 
+        person("Anonymous", "Author2",
+            email = "anonymous@example.com",
             role = c("aut")
         )
     )
