@@ -21,7 +21,11 @@ This anonymous repository contains the `ecosamp` R package for peer review. An e
 
 ```r
 # install.packages("remotes") # if not already installed
-remotes::install_local("path/to/EcoSamp-Sample-designer-8D1D.zip", dependencies = TRUE)
+remotes::install_local(
+  "path/to/EcoSamp-Sample-designer-8D1D.zip",
+  subdir = "ecosamp",
+  dependencies = TRUE
+)
 ```
 
 ## Getting Started
